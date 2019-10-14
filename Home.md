@@ -1,4 +1,4 @@
-# Experiencia de laboratorio numero 2
+# Experiencia de laboratorio número 2
 
 Por solicitud del profesor Marcelino Araya se realiza una breve descripción de lo acontecido en la experiencia numero 2 de laboratorio, donde se lograron implementar dos circuitos que mediante un controlador fue posible modificar parámetros en cada uno de ellos.
 
@@ -74,7 +74,7 @@ El código empleado para este circuito se logra mediante el uso del archivo pert
 
 
 
-Ahora se presenta el circuito uno obtenido físicamente.
+Ahora se presenta el segundo circuito obtenido físicamente.
 
 
 ![circuito dos físico](http://img.fenixzone.net/i/1oQyuSb.jpeg)
